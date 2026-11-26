@@ -1,0 +1,8 @@
+{
+  "name": "Remix Notion ML & Data Analytics Habit Tracker",
+  "description": "A Notion-style modular habit tracker and personal mastery system tailored for Reading and Gym habits with database views, formulas, streak analytics, and milestone tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
