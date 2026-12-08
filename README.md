@@ -5,61 +5,70 @@
 
 ### Build Better Habits. Stay Consistent. Achieve More.
 
-A modern habit-tracking and productivity application designed to help users build positive routines, monitor progress, and stay motivated.
+A modern habit tracking and productivity application designed to help users build positive routines, monitor their progress, and improve daily productivity.
 
 </div>
 
 ---
 
-## 📌 About The Project
+## 🚀 Overview
 
-The Habit Tracker is a web-based productivity application that helps users organize their daily routines and develop consistent habits.
+Habit Tracker is a web application built using React and TypeScript.
 
-Users can create habits, track daily completion, monitor streaks, and visualize their productivity through an interactive dashboard.
+It provides a platform for organizing daily habits, tracking consistency, monitoring progress, and visualizing productivity.
 
 ## ✨ Features
 
 - 📊 Interactive Dashboard
-- ➕ Add New Habits
-- ✏️ Edit Existing Habits
-- 🗑️ Delete Habits
-- ✅ Mark Habits as Completed
-- 🔥 Track Current Streaks
-- 📈 Monitor Completion Percentage
-- ⏰ Set Reminder Times
-- 📅 Organize Habits by Category
+- ➕ Create and Manage Habits
+- ✏️ Edit and Delete Habits
+- ✅ Daily Habit Tracking
+- 🔥 Streak Tracking
+- 📈 Productivity Analytics
+- 🎨 Modern User Interface
+- ⚡ Smooth Animations
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| React.js | Frontend Development |
-| Vite | Development Environment |
-| Tailwind CSS | UI Styling |
-| JavaScript | Application Logic |
-| Local Storage | Data Persistence |
+**Frontend**
+- React 19
+- TypeScript
+- Vite 6
+- Tailwind CSS 4
+
+**Backend**
+- Node.js
+- Express.js
+
+**Libraries & Tools**
+- Recharts
+- Motion
+- Lucide React
+- Canvas Confetti
+- Google GenAI SDK
+- dotenv
+- esbuild
 
 ## 📂 Project Structure
 
 ```text
 habit-tracker/
 │
-├── public/
 ├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-│
+├── public/
+├── .env.example
+├── .gitignore
 ├── index.html
+├── metadata.json
 ├── package.json
-├── vite.config.js
+├── bun.lock
+├── server.ts
+├── tsconfig.json
+├── vite.config.ts
 └── README.md
 ```
 
-## ⚙️ Installation & Setup
+## ⚙️ Installation
 
 ### 1. Clone the repository
 
@@ -67,7 +76,7 @@ habit-tracker/
 git clone https://github.com/YOUR_USERNAME/habit-tracker.git
 ```
 
-### 2. Navigate to project folder
+### 2. Navigate to the project
 
 ```bash
 cd habit-tracker
@@ -76,37 +85,37 @@ cd habit-tracker
 ### 3. Install dependencies
 
 ```bash
-npm install
+bun install
 ```
 
-### 4. Start development server
+### 4. Start the development server
 
 ```bash
-npm run dev
+bun run dev
 ```
 
-### 5. Open in browser
+### 5. Build the project
 
-```text
-http://localhost:5173
+```bash
+bun run build
 ```
 
-## 🎯 Project Goals
+## 🎯 Project Objectives
 
-- Improve daily productivity.
-- Encourage consistency.
-- Build positive habits.
-- Visualize personal progress.
-- Develop practical frontend development skills.
+- Encourage consistent daily routines.
+- Improve personal productivity.
+- Track habit completion.
+- Visualize progress and performance.
+- Practice modern full-stack development.
 
-## 🚀 Future Enhancements
+## 🔮 Future Improvements
 
 - User Authentication
-- Cloud Database Integration
+- Database Integration
+- AI-powered Habit Suggestions
 - Weekly and Monthly Reports
-- Habit Analytics
-- Dark and Light Themes
-- Push Notifications
+- Personalized Analytics
+- Cloud Synchronization
 
 ## 👨‍💻 Developer
 
@@ -120,8 +129,8 @@ GitHub: https://github.com/YOUR_USERNAME
 
 <div align="center">
 
-### ⭐ If you like this project, consider giving it a star!
+### 💻 Code • Track • Improve • Repeat
 
-**Code • Track • Improve • Repeat**
+⭐ If you like this project, consider giving it a star!
 
 </div>
