@@ -1,92 +1,122 @@
+# ⚡ Habit Tracker & Productivity OS
 
-# 🎯 Habit Tracker & Productivity App
+A modern habit-tracking and productivity application built to help users develop consistent routines, monitor progress, organize learning, and manage personal goals.
 
-<div align="center">
-
-### Build Better Habits. Stay Consistent. Achieve More.
-
-A modern habit tracking and productivity application designed to help users build positive routines, monitor their progress, and improve daily productivity.
-
-</div>
-
----
-
-## 🚀 Overview
-
-Habit Tracker is a web application built using React and TypeScript.
-
-It provides a platform for organizing daily habits, tracking consistency, monitoring progress, and visualizing productivity.
+Built with React, TypeScript, Vite, Tailwind CSS, Express, and Google Gemini AI.
 
 ## ✨ Features
 
-- 📊 Interactive Dashboard
-- ➕ Create and Manage Habits
-- ✏️ Edit and Delete Habits
-- ✅ Daily Habit Tracking
-- 🔥 Streak Tracking
-- 📈 Productivity Analytics
-- 🎨 Modern User Interface
-- ⚡ Smooth Animations
+### 📊 Habit Management
+- Create, edit, archive, and delete habits.
+- Set daily targets, priorities, categories, and frequencies.
+- Track completion history and notes.
+- Monitor current and longest streaks.
+
+### 📈 Progress & Analytics
+- Daily and weekly completion percentages.
+- Numerical target tracking for time-based and count-based habits.
+- Visual progress bars.
+- Dashboard statistics, including completion rate, highest streak, and logged hours.
+
+### 🗂️ Multiple Workspace Views
+- Table View
+- Calendar View
+- Matrix View
+- Console View
+- Analytics Dashboard
+
+### 🎯 Productivity Planning
+- Study planner for coding practice, DSA, and revision.
+- Weekly fitness schedule management.
+- Sprint goals with deadlines and checklists.
+- Learning roadmap with topics, skills, and resources.
+- Focus timer and study-session logging.
+
+### 🔔 Reminder System
+- Configure scheduled habit reminders.
+- Browser notifications and in-app alerts.
+- Optional reminder sound.
+- Snooze reminders and quickly log habits.
+
+### 🤖 AI Daily Insights
+- Google Gemini integration for habit analysis.
+- Generates insights using streak and completion statistics.
+- Provides Data Analytics and Machine Learning-inspired motivation.
+- Includes fallback insights when the Gemini API is unavailable.
+
+### 💾 Data Management
+- Browser Local Storage persistence.
+- Export workspace data as JSON.
+- Import previously exported backups.
+- Reset workspace to default settings.
 
 ## 🛠️ Tech Stack
 
-**Frontend**
-- React 19
-- TypeScript
-- Vite 6
-- Tailwind CSS 4
+| Technology | Purpose |
+|---|---|
+| React 19 | User interface |
+| TypeScript | Type-safe development |
+| Vite | Development server and build tool |
+| Tailwind CSS 4 | Styling |
+| Express.js | Backend server and API |
+| Google Gemini AI | AI-powered daily insights |
+| Recharts | Data visualization |
+| Motion | UI animations |
+| Lucide React | Icons |
+| Canvas Confetti | Completion celebrations |
+| Bun | Package management and scripts |
 
-**Backend**
-- Node.js
-- Express.js
-
-**Libraries & Tools**
-- Recharts
-- Motion
-- Lucide React
-- Canvas Confetti
-- Google GenAI SDK
-- dotenv
-- esbuild
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
 habit-tracker/
-│
 ├── src/
-├── public/
+│   ├── components/
+│   ├── data/
+│   ├── utils/
+│   ├── App.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   └── types.ts
 ├── .env.example
 ├── .gitignore
-├── index.html
-├── metadata.json
 ├── package.json
-├── bun.lock
 ├── server.ts
-├── tsconfig.json
-├── vite.config.ts
 └── README.md
 ```
 
-## ⚙️ Installation
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js
+- Bun package manager
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/habit-tracker.git
-```
-
-### 2. Navigate to the project
-
-```bash
+git clone YOUR_REPOSITORY_URL
 cd habit-tracker
 ```
 
-### 3. Install dependencies
+Replace `YOUR_REPOSITORY_URL` with your GitHub repository URL.
+
+### 2. Install dependencies
 
 ```bash
 bun install
 ```
+
+### 3. Configure environment variables
+
+Create a `.env` file in the project root:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+The Gemini API key is optional. Without it, the application uses built-in fallback insights.
+
+Keep `.env` private. Never commit your actual API key to GitHub.
 
 ### 4. Start the development server
 
@@ -94,43 +124,68 @@ bun install
 bun run dev
 ```
 
-### 5. Build the project
+Open:
+
+```text
+http://localhost:3000
+```
+
+### 5. Build for production
 
 ```bash
 bun run build
 ```
 
-## 🎯 Project Objectives
+### 6. Start the production server
 
-- Encourage consistent daily routines.
-- Improve personal productivity.
-- Track habit completion.
-- Visualize progress and performance.
-- Practice modern full-stack development.
+```bash
+NODE_ENV=production bun run start
+```
 
-## 🔮 Future Improvements
+On Windows PowerShell:
 
-- User Authentication
-- Database Integration
-- AI-powered Habit Suggestions
-- Weekly and Monthly Reports
-- Personalized Analytics
-- Cloud Synchronization
+```powershell
+$env:NODE_ENV="production"
+bun run start
+```
 
-## 👨‍💻 Developer
+## 🔌 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/api/gemini/daily-insight` | Generates AI-powered daily habit insights |
+| GET | `/api/health` | Checks server status |
+
+## 💾 Data Storage
+
+The application uses browser Local Storage to save workspace information, including habits, completion history, schedules, goals, settings, and study logs.
+
+**Important:** Data is stored locally in the browser. It does not automatically synchronize between devices. Export JSON backups to preserve your workspace data.
+
+Scheduled reminders are checked while the application is running. They are not server-side push notifications.
+
+## 🔐 Security
+
+- Store API keys in environment variables.
+- Keep `.env` excluded through `.gitignore`.
+- Never expose private API credentials in frontend code.
+- Use `.env.example` for placeholder configuration.
+
+## 🌱 Future Improvements
+
+- Cloud database integration.
+- User authentication.
+- Cross-device synchronization.
+- Progressive Web App support.
+- More detailed analytics.
+- Additional productivity integrations.
+
+## 👨‍💻 Author
 
 **Srikar Y**
 
 AI & Data Science Student
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: [Your GitHub Profile]()
 
 ---
-
-<div align="center">
-
-### 💻 Code • Track • Improve • Repeat
-
-⭐ If you like this project, consider giving it a star!
-
-</div>
